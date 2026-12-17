@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evaluasi SMOTE &amp; Class Weighting pada IDS XGBoost dan Stabilitas SHAP · UAS Metpen</title>
+  <meta name="description" content="Slide presentasi UAS Metodologi Penelitian Informatika FIK UPN Veteran Jakarta: evaluasi komparatif SMOTE dan Class Weighting pada kinerja deteksi XGBoost serta stabilitas penjelasan TreeSHAP di CICIoT2023.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+  </noscript>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="slides-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#mainStage">Langsung ke konten slide</a>
+
+  <div id="appShell" class="app-shell mode-present">
+    <header id="topBar" class="topbar">
+      <nav class="bar" aria-label="Navigasi presentasi">
+        <div class="nav-cluster">
+          <button type="button" id="prevBtn" class="icon-btn pn-only" aria-label="Slide sebelumnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <span id="slideCounter" class="counter pn-only" aria-live="polite">01 / 25</span>
+          <button type="button" id="nextBtn" class="icon-btn pn-only" aria-label="Slide berikutnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+          <h1 class="deck-brand">UAS Metpen · IDS XGBoost &amp; Stabilitas SHAP</h1>
+          <button type="button" id="activeSpeakerBtn" class="speaker-pill pn-only" aria-label="Lihat daftar slide milik pembicara saat ini">
+            Baca: P1 · Naura (01-05)
+          </button>
+        </div>
+
+        <div class="action-cluster">
+          <button type="button" id="tocBtn" class="ctrl-btn" aria-expanded="false" aria-controls="tocPanel">
+            <span>Daftar isi</span>
+            <span class="kbd-hint" aria-hidden="true">D</span>
+          </button>
+          <button type="button" id="notesBtn" class="ctrl-btn pn-only" aria-pressed="false" aria-controls="notesDrawer">
+            <span>Catatan</span>
+            <span class="kbd-hint" aria-hidden="true">N</span>
+          </button>
+          <button type="button" id="modeBtn" class="ctrl-btn" aria-pressed="false">
+            <span>Mode baca</span>
+          </button>
+          <button type="button" id="themeBtn" class="ctrl-btn" aria-pressed="false">
+            Tema gelap
+          </button>
+          <button type="button" id="fsBtn" class="ctrl-btn pn-only" aria-pressed="false">
+            Layar penuh
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <div id="routeAlert" class="route-alert" role="alert" hidden>
+      <span id="routeAlertMsg">Nomor slide tidak ditemukan.</span>
+      <div class="route-alert-actions">
+        <button type="button" id="routeResetBtn" class="ctrl-btn">Ke slide 1</button>
+        <button type="button" id="routeDismissBtn" class="ctrl-btn">Tutup pesan</button>
+      </div>
+    </div>
+
+    <main id="mainStage" class="stage" tabindex="-1">
+      <div id="loadingState" class="state-card" role="status">
+        <p>Memuat 25 slide presentasi, grafik data eksperimen, dan naskah bacaan kelima pembicara...</p>
+      </div>
+
+      <noscript>
+        <div class="state-card" role="alert">
+          <p>Aplikasi presentasi ini memerlukan JavaScript untuk merender 25 slide interaktif dan catatan pembicara. Aktifkan JavaScript pada peramban Anda lalu muat ulang halaman.</p>
+        </div>
+      </noscript>
+
+      <section class="read-toolbar" aria-label="Filter pembicara dan pencarian pada mode baca">
+        <div class="read-toolbar-top">
+          <div class="search-field">
+            <label for="readSearch">Cari topik, tabel, metrik, atau nama fitur</label>
+            <input id="readSearch" type="search" placeholder="Contoh: Tabel IV, urg_count, 90:10, matriks konfusi">
+          </div>
+          <button type="button" id="expandAllNotesBtn" class="ctrl-btn">Buka semua catatan</button>
+        </div>
+        <div id="readFilterRow" class="filter-row" role="group" aria-label="Filter slide berdasarkan anggota pembicara"></div>
+      </section>
+
+      <div id="readEmptyState" class="state-card" role="status" hidden>
+        <p>Tidak ada slide yang cocok dengan kombinasi filter pembicara dan kata kunci pencarian saat ini.</p>
+        <button type="button" id="resetReadFilterBtn" class="ctrl-btn">Reset filter &amp; tampilkan 25 slide</button>
+      </div>
+
+      <div id="slidesViewport" class="slides-viewport"></div>
+    </main>
+
+    <section id="notesDrawer" class="notes-drawer" aria-label="Panel catatan pembicara" hidden>
+      <div class="notes-drawer-inner">
+        <div class="notes-drawer-head">
+          <h2 id="notesDrawerTitle">Catatan Pembicara · Slide 01 / 25</h2>
+          <div class="notes-meta-chips">
+            <span id="notesDrawerSpeaker" class="meta-badge">P1 · Naura Shakyna Dhida</span>
+            <span id="notesDrawerDuration" class="meta-badge">~35 detik</span>
+            <button type="button" id="closeNotesBtn" class="ctrl-btn">Tutup catatan</button>
+          </div>
+        </div>
+        <div id="notesDrawerCue" class="notes-cue"></div>
+        <p id="notesDrawerScript" class="notes-script"></p>
+        <div id="notesDrawerHandoff" class="notes-handoff" hidden></div>
+      </div>
+    </section>
+
+    <div id="tocBackdrop" class="toc-backdrop" hidden></div>
+    <aside id="tocPanel" class="toc-drawer" aria-label="Daftar isi slide dan pembagian pembicara" hidden>
+      <div class="toc-head">
+        <h2>Daftar isi &amp; pembagian baca</h2>
+        <button type="button" id="closeTocBtn" class="ctrl-btn">Tutup</button>
+      </div>
+      <div class="toc-controls">
+        <div class="search-field">
+          <label for="tocSearch">Cari slide di daftar isi</label>
+          <input id="tocSearch" type="search" placeholder="Ketik nomor slide, tabel, atau nama...">
+        </div>
+        <div id="tocFilterRow" class="filter-row" role="group" aria-label="Filter daftar isi per pembicara"></div>
+        <div id="tocSpeakerSummary" class="toc-speaker-summary" hidden></div>
+      </div>
+      <div id="tocEmptyState" class="state-card" role="status" hidden>
+        <p>Tidak ditemukan slide yang sesuai dengan pencarian tersebut di daftar isi.</p>
+        <button type="button" id="resetTocFilterBtn" class="ctrl-btn">Reset pencarian daftar isi</button>
+      </div>
+      <ol id="tocList" class="toc-list"></ol>
+    </aside>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <span>UAS Metodologi Penelitian · Informatika FIK UPN "Veteran" Jakarta · Pintasan: Panah Kiri/Kanan (slide), N (catatan), T (mode baca), D (daftar isi)</span>
+        <a href="#topBar">Ke navigasi atas</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
