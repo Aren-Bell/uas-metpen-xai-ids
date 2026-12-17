@@ -746,64 +746,64 @@ window.SLIDES_DATA = [
       <div class="g2">
         <div class="card stagger" style="--k:0">
           <div class="tag-row"><span class="num-tag">PANEL A · RECALL KELAS SERANGAN</span><span class="mono">Lebih tinggi lebih baik</span></div>
-          <svg class="svg-chart" viewBox="0 0 420 220" width="420" height="220" role="img" aria-label="Grafik garis Recall kelas serangan dari 50:50 ke 95:5: semua 0,9998 di 50:50; SMOTE unggul 0,9996 di 80:20; Class Weight unggul 0,9968 di 90:10; Baseline dan SMOTE berimpit 0,9934 di 95:5 sedangkan Class Weight turun ke 0,9905.">
-            <line x1="54" y1="24" x2="394" y2="24" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
-            <line x1="54" y1="78" x2="394" y2="78" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
-            <line x1="54" y1="132" x2="394" y2="132" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
-            <line x1="54" y1="186" x2="394" y2="186" stroke="var(--border-ctrl)"/>
+          <svg class="svg-chart" viewBox="0 0 425 220" width="425" height="220" role="img" aria-label="Grafik garis Recall kelas serangan dari 50:50 ke 95:5: semua 0,9998 di 50:50; SMOTE unggul 0,9996 di 80:20; Class Weight unggul 0,9968 di 90:10; Baseline dan SMOTE berimpit 0,9934 di 95:5 sedangkan Class Weight turun ke 0,9905.">
+            <line x1="54" y1="24" x2="344" y2="24" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
+            <line x1="54" y1="78" x2="344" y2="78" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
+            <line x1="54" y1="132" x2="344" y2="132" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
+            <line x1="54" y1="186" x2="344" y2="186" stroke="var(--border-ctrl)"/>
             <text x="48" y="28" text-anchor="end" fill="var(--ink-muted)" font-size="10">1,000</text>
             <text x="48" y="82" text-anchor="end" fill="var(--ink-muted)" font-size="10">0,997</text>
             <text x="48" y="136" text-anchor="end" fill="var(--ink-muted)" font-size="10">0,994</text>
             <text x="48" y="190" text-anchor="end" fill="var(--ink-muted)" font-size="10">0,990</text>
 
             <text x="72" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">50:50</text>
-            <text x="172" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">80:20</text>
-            <text x="272" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">90:10</text>
-            <text x="372" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">95:5</text>
+            <text x="160" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">80:20</text>
+            <text x="248" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">90:10</text>
+            <text x="336" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">95:5</text>
 
-            <polyline fill="none" stroke="var(--ink-muted)" stroke-width="2.4" stroke-dasharray="5,3" points="72,27 172,53 272,90 372,131"/>
-            <polyline fill="none" stroke="var(--cobalt)" stroke-width="2.8" points="72,27 172,30 272,82 372,131"/>
-            <polyline fill="none" stroke="var(--ochre)" stroke-width="2.6" points="72,27 172,56 272,76 372,178"/>
+            <polyline fill="none" stroke="var(--ink-muted)" stroke-width="2.4" stroke-dasharray="5,3" points="72,27 160,53 248,90 336,131"/>
+            <polyline fill="none" stroke="var(--cobalt)" stroke-width="2.8" points="72,27 160,30 248,82 336,131"/>
+            <polyline fill="none" stroke="var(--ochre)" stroke-width="2.6" points="72,27 160,56 248,76 336,178"/>
 
-            <circle cx="172" cy="30" r="4.5" fill="var(--cobalt)"/>
-            <text x="172" y="19" text-anchor="middle" fill="var(--cobalt)" font-size="9.5" font-weight="700">S: 99,96%</text>
-            <circle cx="272" cy="76" r="4.5" fill="var(--ochre)"/>
-            <text x="272" y="66" text-anchor="middle" fill="var(--ochre)" font-size="9.5" font-weight="700">W: 99,68%</text>
-            <circle cx="372" cy="131" r="5" fill="var(--cobalt)"/>
-            <text x="386" y="117" text-anchor="end" fill="var(--ink)" font-size="9.5" font-weight="700">B &amp; S: 99,34%</text>
-            <circle cx="372" cy="178" r="4.5" fill="var(--vermilion)"/>
-            <text x="360" y="182" text-anchor="end" fill="var(--vermilion)" font-size="9.5" font-weight="700">W: 99,05%</text>
+            <circle cx="160" cy="30" r="4.5" fill="var(--cobalt)"/>
+            <text x="160" y="18" text-anchor="middle" fill="var(--cobalt)" font-size="9.5" font-weight="700">S: 99,96%</text>
+            <circle cx="248" cy="76" r="4.5" fill="var(--ochre)"/>
+            <text x="248" y="64" text-anchor="middle" fill="var(--ochre)" font-size="9.5" font-weight="700">W: 99,68%</text>
+            <circle cx="336" cy="131" r="5" fill="var(--cobalt)"/>
+            <text x="345" y="134" text-anchor="start" fill="var(--ink)" font-size="9.5" font-weight="700">B &amp; S: 99,34%</text>
+            <circle cx="336" cy="178" r="4.5" fill="var(--vermilion)"/>
+            <text x="345" y="181" text-anchor="start" fill="var(--vermilion)" font-size="9.5" font-weight="700">W: 99,05%</text>
           </svg>
         </div>
         <div class="card stagger" style="--k:1">
           <div class="tag-row"><span class="num-tag">PANEL B · FALSE NEGATIVE RATE (FNR)</span><span class="mono">Lebih rendah lebih baik</span></div>
-          <svg class="svg-chart" viewBox="0 0 420 220" width="420" height="220" role="img" aria-label="Grafik garis FNR dari 50:50 ke 95:5: naik dari 0,0002 di 50:50 menjadi 0,0066 pada Baseline dan SMOTE serta 0,0095 pada Class Weighting di 95:5.">
-            <line x1="54" y1="24" x2="394" y2="24" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
-            <line x1="54" y1="78" x2="394" y2="78" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
-            <line x1="54" y1="132" x2="394" y2="132" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
-            <line x1="54" y1="186" x2="394" y2="186" stroke="var(--border-ctrl)"/>
+          <svg class="svg-chart" viewBox="0 0 425 220" width="425" height="220" role="img" aria-label="Grafik garis FNR dari 50:50 ke 95:5: naik dari 0,0002 di 50:50 menjadi 0,0066 pada Baseline dan SMOTE serta 0,0095 pada Class Weighting di 95:5.">
+            <line x1="54" y1="24" x2="344" y2="24" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
+            <line x1="54" y1="78" x2="344" y2="78" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
+            <line x1="54" y1="132" x2="344" y2="132" stroke="var(--border-soft)" stroke-dasharray="3,3"/>
+            <line x1="54" y1="186" x2="344" y2="186" stroke="var(--border-ctrl)"/>
             <text x="48" y="28" text-anchor="end" fill="var(--ink-muted)" font-size="10">1,00%</text>
             <text x="48" y="82" text-anchor="end" fill="var(--ink-muted)" font-size="10">0,67%</text>
             <text x="48" y="136" text-anchor="end" fill="var(--ink-muted)" font-size="10">0,33%</text>
             <text x="48" y="190" text-anchor="end" fill="var(--ink-muted)" font-size="10">0,00%</text>
 
             <text x="72" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">50:50</text>
-            <text x="172" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">80:20</text>
-            <text x="272" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">90:10</text>
-            <text x="372" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">95:5</text>
+            <text x="160" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">80:20</text>
+            <text x="248" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">90:10</text>
+            <text x="336" y="206" text-anchor="middle" fill="var(--ink)" font-size="10.5" font-weight="700">95:5</text>
 
-            <polyline fill="none" stroke="var(--ink-muted)" stroke-width="2.4" stroke-dasharray="5,3" points="72,183 172,157 272,120 372,79"/>
-            <polyline fill="none" stroke="var(--cobalt)" stroke-width="2.8" points="72,183 172,180 272,128 372,79"/>
-            <polyline fill="none" stroke="var(--ochre)" stroke-width="2.6" points="72,183 172,154 272,134 372,32"/>
+            <polyline fill="none" stroke="var(--ink-muted)" stroke-width="2.4" stroke-dasharray="5,3" points="72,183 160,157 248,120 336,79"/>
+            <polyline fill="none" stroke="var(--cobalt)" stroke-width="2.8" points="72,183 160,180 248,128 336,79"/>
+            <polyline fill="none" stroke="var(--ochre)" stroke-width="2.6" points="72,183 160,154 248,134 336,32"/>
 
-            <circle cx="172" cy="180" r="4.5" fill="var(--cobalt)"/>
-            <text x="180" y="176" fill="var(--cobalt)" font-size="9.5" font-weight="700">S: 0,04%</text>
-            <circle cx="272" cy="134" r="4.5" fill="var(--ochre)"/>
-            <text x="272" y="150" text-anchor="middle" fill="var(--ochre)" font-size="9.5" font-weight="700">W: 0,32%</text>
-            <circle cx="372" cy="79" r="5" fill="var(--cobalt)"/>
-            <text x="388" y="96" text-anchor="end" fill="var(--ink)" font-size="9.5" font-weight="700">B &amp; S: 0,66%</text>
-            <circle cx="372" cy="32" r="4.5" fill="var(--vermilion)"/>
-            <text x="360" y="36" text-anchor="end" fill="var(--vermilion)" font-size="9.5" font-weight="700">W: 0,95%</text>
+            <circle cx="160" cy="180" r="4.5" fill="var(--cobalt)"/>
+            <text x="166" y="175" fill="var(--cobalt)" font-size="9.5" font-weight="700">S: 0,04%</text>
+            <circle cx="248" cy="134" r="4.5" fill="var(--ochre)"/>
+            <text x="248" y="150" text-anchor="middle" fill="var(--ochre)" font-size="9.5" font-weight="700">W: 0,32%</text>
+            <circle cx="336" cy="79" r="5" fill="var(--cobalt)"/>
+            <text x="345" y="83" text-anchor="start" fill="var(--ink)" font-size="9.5" font-weight="700">B &amp; S: 0,66%</text>
+            <circle cx="336" cy="32" r="4.5" fill="var(--vermilion)"/>
+            <text x="345" y="36" text-anchor="start" fill="var(--vermilion)" font-size="9.5" font-weight="700">W: 0,95%</text>
           </svg>
         </div>
       </div>
